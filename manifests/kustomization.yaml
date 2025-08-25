@@ -3,3 +3,7 @@ kind: Kustomization
 resources:
   - deployment.yaml
   - service.yaml
+configMapGenerator:
+- name: nginx-configmap
+  files:
+  - index.html=html/index.html
